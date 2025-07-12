@@ -30,15 +30,16 @@ TBD
 
 * [Titus Brown](http://ivory.idyll.org/lab/), University of California Davis
 * [Amy Willis](http://statisticaldiversitylab.com/), University of Washington
+* [Cristina Boucher](https://www.christinaboucher.com/), University of Florida
 * [Ben Callahan](https://callahanlab.cvm.ncsu.edu/), North Carolina State University
 * [Mike Lee](https://astrobiomike.github.io/research/), NASA Ames Research Center
 * [Todd Treangen](https://profiles.rice.edu/faculty/todd-treangen), Rice University
-
-<!-- @CTB Cristina and Iva -->
+* [Iva Veseli](https://scholar.google.com/citations?user=G71sI14AAAAJ&hl=en), Helmholtz Institute for Functional Marine Biodiversity
 
 ### Workshop TAs
 
 <!-- @CTB -->
+TBD
 
 ### Code of Conduct and Accessibility
 
