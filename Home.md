@@ -21,8 +21,7 @@ You will need to bring a laptop to actively participate in this course. The MBL 
 
 ## Accessing our cloud computers
 
-<!-- @CTB The page with links to our cloud computers can be found [**here**](accessing-our-cloud-computers). -->
-TBD
+The page with links to our cloud computers can be found [**here**](accessing-our-cloud-computers).
 
 ## General Course Information
 
