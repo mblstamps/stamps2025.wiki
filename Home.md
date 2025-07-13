@@ -38,8 +38,11 @@ TBD
 
 ### Workshop TAs
 
-<!-- @CTB -->
-TBD
+* Maria Valdez (UW)
+* Sarah Teichman (UW)
+* Natalie Kokroko (Rice)
+* Jordan Rabasco (NC State)
+* Hugo Monteiro (UC Davis)
 
 ### Code of Conduct and Accessibility
 
