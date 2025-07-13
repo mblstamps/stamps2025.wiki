@@ -48,7 +48,19 @@ TBD
 
 ## Schedule
 
-<!-- @CTB -->
+| Date      | Theme     | Morning (9am-noon)                                                                           | Arvo (2-5pm)                                                                                                   | Evening (7pm+) - Candle House | 7pm+ - library | Notes |
+| --------- | --------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | ----------------------------- | -------------- | ----- |
+| Mon 7/14  | arrival   | \-                                                                                           | \-                                                                                                             | reception &c (location TBD)   |                |       |
+| Tues 7/15 | intro     | welcome & intro: Amy; sequencing: Ben                                                        | topics & techniques: Titus; intro stats: Amy                                                                   | R hands on<br>(Sarah & Maria) |                |       |
+| Wed 7/16  | 16s       | ASVs (ben); cheryl gherst / MBL: 11:55am                                                     | ASVs/phyloseq (ben)                                                                                            | hands-on: ben                 |                |       |
+| Th 7/17   | mgx       | intro metagenomics (titus)                                                                   | more metagenomics<br>(titus)                                                                                   | hands-on: titus               |                |       |
+| Fri 7/18  | mgx       | metagenomics (todd)                                                                          | AMRs/MGEs (annotation) and/or pangenomics through lens of genome conservation (evolution/mutation) (christina) | hands-on: mgx                 |                |       |
+| Sat 7/19  | mgx       | anvio / metabolism (iva)                                                                     | anvio / metabolism (iva)                                                                                       | hands on: iva                 |                |       |
+| Sun 7/20  | free day  | \-                                                                                           | \-                                                                                                             | \-                            |                |       |
+| Mon 7/21  | stats     | stats (amy et al)                                                                            | stats (amy et al)                                                                                              | hands-on: amy                 |                |       |
+| Tues 7/22 | adv       | crapbag morning<br>phylogenomics / data integration MTX, MGX<br>(amy & maria & sarah tucker) | contam (ben) + stat misc (amy)                                                                                 | hands-on: ??                  |                |       |
+| Wed 7/23  | adv       | review + summarize approaches (group work)                                                   | hugo: integrating it all, a story (presentation + Q&A); open lab                                               | graduation + party            |                |       |
+| Th 7/24   | departure | goodbye                                                                                      |                                                                                                                | \-                            |                |       |
 
 ### Schedule overview!
 
