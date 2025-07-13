@@ -43,6 +43,7 @@ TBD
 * Natalie Kokroko (Rice)
 * Jordan Rabasco (NC State)
 * Hugo Monteiro (UC Davis)
+* Sarah Tucker (MBL)
 
 ### Code of Conduct and Accessibility
 
