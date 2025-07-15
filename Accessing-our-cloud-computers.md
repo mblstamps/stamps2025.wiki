@@ -86,5 +86,7 @@
 
 ## Test computers
 
+| Name | JupyterLab link | RStudio link | Anvio link (only when running) | IP |
+| ---- | --------------- | ------------ | ------------------------------ | -- |
 | Titus test | [JupyterLab](http://149.165.172.90:8000) | [RStudio](http://149.165.172.90:8787) | [Anvio](http://149.165.172.90:8080) | 149.165.172.90 |
 
