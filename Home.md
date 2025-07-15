@@ -85,3 +85,20 @@ Daily dining hall sessions in the Swope Cafeteria:
 - **Lunch**: 11:30am – 1:30pm
 - **Dinner**: 5:00pm – 7:30pm
 
+**Daily Schedule**
+
+#### <a name="17"></a> Mon, 14 July
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| All day | **Arrival day!**  |  
+| 5 - 7 pm | Dinner in Swope (Swope is our regular meal location, and dinner hours are 5:00-7:30pm)
+| 7 - 9 pm | Evening welcome reception at MBL Club (100 Water St., park side entrance, [map here](https://github.com/mblstamps/stamps2024/blob/main/images/MBL-club-location.png)) + activities |
+
+#### <a name="18"></a> Tuesday, 15 July
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| 9am - noon | [Welcome to STAMPS!](https://github.com/mblstamps/stamps2025/blob/main/day1/00-orientation-2025.pdf) - Amy and Titus <br />  |
+| 2pm - 5pm |   |
+| 7pm - 9pm |   |
