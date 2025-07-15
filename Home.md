@@ -40,7 +40,7 @@ The page with links to our cloud computers can be found [**here**](accessing-our
 * Maria Valdez (UW)
 * Sarah Teichman (UW)
 * Natalie Kokroko (Rice)
-* Jordan Rabasco (NC State)
+* Jorden Rabasco (NC State)
 * Hugo Monteiro (UC Davis)
 * Sarah Tucker (MBL)
 
