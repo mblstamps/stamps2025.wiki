@@ -22,5 +22,10 @@ download.file("https://raw.githubusercontent.com/statdivlab/stamps2025/refs/head
 
 `breakaway` and `DivNet` lab: <br>
 ```
-download.file("https://raw.githubusercontent.com/statdivlab/stamps2025/refs/heads/main/stats-labs/diversity-lab/diversity-lab.Rmd", "diversity-lab.Rmd")
+download.file("https://raw.githubusercontent.com/statdivlab/stamps2025/refs/heads/main/stats-labs/diversity-lab/diversity-lab-key.Rmd", "diversity-lab.Rmd")
+```
+
+`breakaway` and `DivNet` lab solutions: <br>
+```
+download.file("https://raw.githubusercontent.com/statdivlab/stamps2025/refs/heads/main/stats-labs/diversity-lab/diversity-lab-key.Rmd", "diversity-lab.Rmd")
 ```
