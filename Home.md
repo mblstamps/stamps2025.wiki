@@ -101,4 +101,4 @@ Daily dining hall sessions in the Swope Cafeteria:
 |:-------------:|:-------------:|
 | 9am - noon | [Welcome to STAMPS!](https://github.com/mblstamps/stamps2025/blob/main/day1/00-orientation-2025.pdf) - Amy and Titus <br /> [16S Sequencing](https://github.com/mblstamps/stamps2025/blob/main/day1/STAMPS25_Sequencing.pdf) - Ben <br/> |
 | 2pm - 5pm |  |
-| 7pm - 9pm | [R workshop](https://github.com/mblstamps/stamps2025/blob/main/day1/R_workshop.zip)  |
+| 7pm - 9pm | [R workshop](https://github.com/mblstamps/stamps2025/blob/main/day1/R_workshop.zip) - Sarah VT & María  |
