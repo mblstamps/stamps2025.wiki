@@ -109,4 +109,4 @@ Daily dining hall sessions in the Swope Cafeteria:
 |:-------------:|:-------------:|
 | 9am - noon | [16S: ASVs and OTUs](https://github.com/mblstamps/stamps2025/blob/main/day2/STAMPS25_AmpliconsOTUsASVs.pdf) - Ben <br/> [DADA2 Workflow](https://github.com/mblstamps/stamps2025/blob/main/day2/STAMPS25_dada2_workflow.html) Click on link then download to render - Ben|
 | 2pm - 5pm | [DADA2 WalkThrough Activity: Illumina](https://github.com/mblstamps/stamps2025/blob/main/day2/dada2_lab_IlluminaPE.R) - Ben <br /> |
-| 7pm - 9pm |[DADA2 WalkThrough Activity: Pacbio](https://github.com/mblstamps/stamps2025/blob/main/day2/dada2_lab_PacbioHiFi.R) - Ben <br /> [16S: Long Read](https://github.com/mblstamps/stamps2025/blob/main/day2/STAMPS25_LongReadAmpliconSequencing.pdf) - Ben|
+| 7pm - 9pm |[16S: Long Read](https://github.com/mblstamps/stamps2025/blob/main/day2/STAMPS25_LongReadAmpliconSequencing.pdf) - Ben <br/> [DADA2 WalkThrough Activity: Pacbio](https://github.com/mblstamps/stamps2025/blob/main/day2/dada2_lab_PacbioHiFi.R) - Ben <br /> |
