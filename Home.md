@@ -99,6 +99,12 @@ Daily dining hall sessions in the Swope Cafeteria:
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon | [Welcome to STAMPS!](https://github.com/mblstamps/stamps2025/blob/main/day1/00-orientation-2025.pdf) - Amy and Titus <br /> [16S Sequencing](https://github.com/mblstamps/stamps2025/blob/main/day1/STAMPS25_Sequencing.pdf) - Ben <br/> |
+| 9am - noon | [Welcome to STAMPS!](https://github.com/mblstamps/stamps2025/blob/main/day1/00-orientation-2025.pdf) - Amy and Titus <br /> [Intro to Microbiome Sequencing](https://github.com/mblstamps/stamps2025/blob/main/day1/STAMPS25_Sequencing.pdf) - Ben <br/> |
 | 2pm - 5pm | [Getting started with our computing environment!](https://hackmd.io/zEpAkqJGTP2DNUmso8jNcw?view) - Titus <br /> [Statistics primer](https://github.com/mblstamps/stamps2025/blob/main/day1/0-primer-posted.pdf) - Amy <br/> |
 | 7pm - 9pm | [R workshop](https://github.com/mblstamps/stamps2025/blob/main/day1/R_workshop.zip) - Sarah VT & María <br /> [R workshop keys](https://github.com/statdivlab/stamps2025/tree/main/R-materials/keys) <br/> |
+
+#### <a name="18"></a> Tuesday, 15 July
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| 9am - noon | [16S: ASVs and OTUs]() - Ben |
