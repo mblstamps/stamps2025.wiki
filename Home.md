@@ -107,4 +107,4 @@ Daily dining hall sessions in the Swope Cafeteria:
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon | [16S: ASVs and OTUs](https://github.com/mblstamps/stamps2025/blob/main/day2/STAMPS25_AmpliconsOTUsASVs.pdf) - Ben [16S: Long Read](https://github.com/mblstamps/stamps2025/blob/main/day2/STAMPS25_LongReadAmpliconSequencing.pdf)|
+| 9am - noon | [16S: ASVs and OTUs](https://github.com/mblstamps/stamps2025/blob/main/day2/STAMPS25_AmpliconsOTUsASVs.pdf) - Ben [16S: Long Read](https://github.com/mblstamps/stamps2025/blob/main/day2/STAMPS25_LongReadAmpliconSequencing.pdf) - Ben|
