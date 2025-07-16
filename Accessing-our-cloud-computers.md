@@ -50,6 +50,7 @@
 | Weeks, Denita| [JupyterLab](http://149.165.172.4:8000) | [RStudio](http://149.165.172.4:8787) | [Anvio](http://149.165.172.4:8080) | 149.165.172.4 |
 | Williams, Janet| [JupyterLab](http://149.165.172.65:8000) | [RStudio](http://149.165.172.65:8787) | [Anvio](http://149.165.172.65:8080) | 149.165.172.65 |
 | Yeo, Erica| [JupyterLab](http://149.165.168.75:8000) | [RStudio](http://149.165.168.75:8787) | [Anvio](http://149.165.168.75:8080) | 149.165.168.75 |
+| Nyame, Akosua | [JupyterLab](http://149.165.168.246:8000) | [RStudio](http://149.165.168.246:8787) | [Anvio](http://149.165.168.246:8080) | 149.165.168.246 |
 ---
 
 ## Instructors
@@ -81,7 +82,7 @@
 | Backup 1 | [JupyterLab](http://149.165.169.25:8000) | [RStudio](http://149.165.169.25:8787) | [Anvio](http://149.165.169.25:8080) | 149.165.169.25 |
 | Backup 2 | [JupyterLab](http://149.165.175.58:8000) | [RStudio](http://149.165.175.58:8787) | [Anvio](http://149.165.175.58:8080) | 149.165.175.58 |
 | Backup 3 | [JupyterLab](http://149.165.171.153:8000) | [RStudio](http://149.165.171.153:8787) | [Anvio](http://149.165.171.153:8080) | 149.165.171.153 |
-| Backup 4 | [JupyterLab](http://149.165.168.246:8000) | [RStudio](http://149.165.168.246:8787) | [Anvio](http://149.165.168.246:8080) | 149.165.168.246 |
+
 
 
 ## Test computers
