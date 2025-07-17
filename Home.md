@@ -119,10 +119,18 @@ Daily dining hall sessions in the Swope Cafeteria:
 | 2pm - 5pm | Titus - metagenomics more! [slides](https://github.com/mblstamps/stamps2025/blob/main/presentations/2025-stamps-day-3-afternoon.pdf); [afternoon 1](https://hackmd.io/ba-L5YP1ReujbfuJ1oK0_w?view); [afternoon 2](https://hackmd.io/VCQtS1jdQDibwI0UOgsURA?view) |
 | 7pm - 9pm | Titus |
 
-#### <a name="17"></a> Fri, 18 July
+#### <a name="18"></a> Fri, 18 July
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9am - noon | |
 | 2pm - 5pm | Resistome (Metagenomics) - Christina |
 | 7pm - 9pm | T |
+
+#### <a name="19"></a> Sat, 19 July
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| 9am - noon | Iva - anvi'o basics and metabolism. [Morning tutorial](https://hackmd.io/@embSEBL2T862MgMPbNWpmg/H1KSK08Ige) |
+| 2pm - 5pm | Iva - pangenomics |
+| 7pm - 9pm | Iva - anvi'o-related free work + discussion time |
