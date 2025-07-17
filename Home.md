@@ -87,7 +87,7 @@ Daily dining hall sessions in the Swope Cafeteria:
 
 **Daily Schedule**
 
-#### <a name="17"></a> Mon, 14 July
+#### <a name="14"></a> Mon, 14 July
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
@@ -95,7 +95,7 @@ Daily dining hall sessions in the Swope Cafeteria:
 | 5 - 7 pm | Dinner in Swope (Swope is our regular meal location, and dinner hours are 5:00-7:30pm)
 | 7 - 9 pm | Evening welcome reception at MBL Club (100 Water St., park side entrance, [map here](https://github.com/mblstamps/stamps2024/blob/main/images/MBL-club-location.png)) + activities |
 
-#### <a name="18"></a> Tuesday, 15 July
+#### <a name="15"></a> Tuesday, 15 July
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
@@ -103,10 +103,18 @@ Daily dining hall sessions in the Swope Cafeteria:
 | 2pm - 5pm | [Getting started with our computing environment!](https://hackmd.io/zEpAkqJGTP2DNUmso8jNcw?view) - Titus <br /> [Statistics primer](https://github.com/mblstamps/stamps2025/blob/main/day1/0-primer-posted.pdf) - Amy <br/> |
 | 7pm - 9pm | [R workshop](https://github.com/mblstamps/stamps2025/blob/main/day1/R_workshop.zip) - Sarah VT & María <br /> [R workshop keys](https://github.com/statdivlab/stamps2025/tree/main/R-materials/keys) <br/> |
 
-#### <a name="18"></a> Tuesday, 15 July
+#### <a name="16"></a> Wed, 16 July
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9am - noon | [16S: ASVs and OTUs](https://github.com/mblstamps/stamps2025/blob/main/day2/STAMPS25_AmpliconsOTUsASVs.pdf) - Ben <br/> [DADA2 Workflow](https://github.com/mblstamps/stamps2025/blob/main/day2/STAMPS25_dada2_workflow.html) Click on link then download to render - Ben|
 | 2pm - 5pm | [DADA2 WalkThrough Activity: Illumina](https://github.com/mblstamps/stamps2025/blob/main/day2/dada2_lab_IlluminaPE.R) - Ben <br /> |
 | 7pm - 9pm |[16S: Long Read](https://github.com/mblstamps/stamps2025/blob/main/day2/STAMPS25_LongReadAmpliconSequencing.pdf) - Ben <br/> [DADA2 WalkThrough Activity: Pacbio](https://github.com/mblstamps/stamps2025/blob/main/day2/dada2_lab_PacbioHiFi.R) - Ben <br /> |
+
+#### <a name="17"></a> Th, 17 July
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| 9am - noon | Titus |
+| 2pm - 5pm | Titus |
+| 7pm - 9pm | Titus |
