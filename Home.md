@@ -115,6 +115,6 @@ Daily dining hall sessions in the Swope Cafeteria:
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon | Titus - metagenomics! [slides](https://osf.io/45dhu) [PDF](https://github.com/mblstamps/stamps2025/blob/main/day3/2025-stamps-day-3-morning.pdf) [morning I](https://hackmd.io/AysvJ-dwQ62Blvvpxy-pig?view=#Metagenomics-intro-I-sampling-amp-presenceabsence-STAMPS-2025) [morning 2](https://hackmd.io/3IazHGzcQH-qXh0_ndW1dw?view#Metagenomics-intro-II-bioinformatics-techniques-for-measuring-genomes-in-metagenomes-STAMPS-2025)|
-| 2pm - 5pm | Titus |
+| 9am - noon | Titus - metagenomics! [slides](https://osf.io/45dhu) [PDF](https://github.com/mblstamps/stamps2025/blob/main/day3/2025-stamps-day-3-morning.pdf) [morning 1](https://hackmd.io/AysvJ-dwQ62Blvvpxy-pig?view=#Metagenomics-intro-I-sampling-amp-presenceabsence-STAMPS-2025) [morning 2](https://hackmd.io/3IazHGzcQH-qXh0_ndW1dw?view#Metagenomics-intro-II-bioinformatics-techniques-for-measuring-genomes-in-metagenomes-STAMPS-2025)|
+| 2pm - 5pm | Titus - metagenomics more! [slides](https://github.com/mblstamps/stamps2025/blob/main/presentations/2025-stamps-day-3-morning.pdf) [afternoon 1](https://hackmd.io/ba-L5YP1ReujbfuJ1oK0_w?view) afternoon 2 |
 | 7pm - 9pm | Titus |
