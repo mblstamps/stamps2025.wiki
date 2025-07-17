@@ -115,6 +115,6 @@ Daily dining hall sessions in the Swope Cafeteria:
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon | Titus [slides](https://osf.io/45dhu) [morning I](https://hackmd.io/AysvJ-dwQ62Blvvpxy-pig?view=#Metagenomics-intro-I-sampling-amp-presenceabsence-STAMPS-2025) [morning 2](https://hackmd.io/3IazHGzcQH-qXh0_ndW1dw?view#Metagenomics-intro-II-bioinformatics-techniques-for-measuring-genomes-in-metagenomes-STAMPS-2025)|
+| 9am - noon | Titus - metagenomics! [slides](https://osf.io/45dhu) [morning I](https://hackmd.io/AysvJ-dwQ62Blvvpxy-pig?view=#Metagenomics-intro-I-sampling-amp-presenceabsence-STAMPS-2025) [morning 2](https://hackmd.io/3IazHGzcQH-qXh0_ndW1dw?view#Metagenomics-intro-II-bioinformatics-techniques-for-measuring-genomes-in-metagenomes-STAMPS-2025)|
 | 2pm - 5pm | Titus |
 | 7pm - 9pm | Titus |
