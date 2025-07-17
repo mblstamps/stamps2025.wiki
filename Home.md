@@ -124,5 +124,5 @@ Daily dining hall sessions in the Swope Cafeteria:
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9am - noon | |
-| 2pm - 5pm |  |
+| 2pm - 5pm | Resistome (Metagenomics) - Christina |
 | 7pm - 9pm | T |
