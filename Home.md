@@ -123,7 +123,8 @@ Daily dining hall sessions in the Swope Cafeteria:
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon | Metagenomic Assembly, [slides_one](https://github.com/mblstamps/stamps2025/blob/main/day4/STAMPS'25%20Friday%20(AM)%20kickoff%20slides.pdf)  - Todd <br/> [Nanopore](https://github.com/mblstamps/stamps2025/blob/main/day4/Topic1_ONT16S_STAMPS2025.pdf) - Mike <br/> [Emu_tutorial](https://github.com/mblstamps/stamps2025/blob/main/day4/Emu_Tutorial.html) - Todd/Natalie|
+| 9am - noon | Metagenomic Assembly, [slides_one](https://github.com/mblstamps/stamps2025/blob/main/day4/STAMPS'25%20Friday%20(AM)%20kickoff%20slides.pdf)  - Todd <br/> [Nanopore](https://github.com/mblstamps/stamps2025/blob/main/day4/Topic1_ONT16S_STAMPS2025.pdf) - Mike <br/> [Emu_tutorial](https://github.com/mblstamps/stamps2025/blob/main/day4/Emu_Tutorial.html) - Todd/Natalie <br/> 
+More Assembly, [slides_two](https://github.com/mblstamps/stamps2025/blob/main/day4/Topic2_Assembly_STAMPS2025.pdf) - Todd|
 | 2pm - 5pm | Resistome [(Metagenomics)](https://github.com/mblstamps/stamps2025/blob/main/day4/STAMPS-2025_AMR.pdf) - Christina <br/> [AMR++_tutorial](https://github.com/Microbial-Ecology-Group/AMRplusplus/blob/master/docs/Step_by_step_tutorial.md#install-amr-environment) - Christina |
 | 7pm - 9pm | T |
 
