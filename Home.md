@@ -132,5 +132,5 @@ Daily dining hall sessions in the Swope Cafeteria:
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9am - noon | Iva - anvi'o basics and metabolism. [Morning tutorial](https://hackmd.io/@embSEBL2T862MgMPbNWpmg/H1KSK08Ige) |
-| 2pm - 5pm | Iva - pangenomics |
+| 2pm - 5pm | Iva - pangenomics. [Afternoon tutorial](https://hackmd.io/@embSEBL2T862MgMPbNWpmg/BkfAlpwIll) |
 | 7pm - 9pm | Iva - anvi'o-related free work + discussion time |
