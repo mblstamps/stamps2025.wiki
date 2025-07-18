@@ -123,7 +123,7 @@ Daily dining hall sessions in the Swope Cafeteria:
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon | |
+| 9am - noon | Metagenomic Assembly, [slides_one](https://github.com/mblstamps/stamps2025/blob/main/day4/STAMPS'25%20Friday%20(AM)%20kickoff%20slides.pdf)  - Todd|
 | 2pm - 5pm | Resistome (Metagenomics) - Christina |
 | 7pm - 9pm | T |
 
