@@ -129,6 +129,8 @@ Daily dining hall sessions in the Swope Cafeteria:
 
 #### <a name="19"></a> Sat, 19 July
 
+[Slides Figshare Link.](https://figshare.com/articles/presentation/Lecture_slides_for_STAMPS_course_-_anvi_o_day/29598452) (Sorry, the slides are too big for Github...)
+
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9am - noon | Iva - anvi'o basics and metabolism. [Morning tutorial](https://hackmd.io/@embSEBL2T862MgMPbNWpmg/H1KSK08Ige) |
