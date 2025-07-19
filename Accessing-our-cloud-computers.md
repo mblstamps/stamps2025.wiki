@@ -31,7 +31,7 @@
 | Heiman, Jordan| [JupyterLab](http://149.165.175.244:8000) | [RStudio](http://149.165.175.244:8787) | [Anvio](http://149.165.175.244:8080) | 149.165.175.244 |
 | Holliman, Deva| [JupyterLab](http://149.165.175.29:8000) | [RStudio](http://149.165.175.29:8787) | [Anvio](http://149.165.175.29:8080) | 149.165.175.29 |
 | Howe, Katie| [JupyterLab](http://149.165.168.107:8000) | [RStudio](http://149.165.168.107:8787) | [Anvio](http://149.165.168.107:8080) | 149.165.168.107 |
-| Kennedy, Katherine| [JupyterLab](http://149.165.168.81:8000) | [RStudio](http://149.165.168.81:8787) | [Anvio](http://149.165.168.81:8080) | 149.165.168.81 |
+| Kennedy, Katherine | [JupyterLab](http://149.165.169.25:8000) | [RStudio](http://149.165.169.25:8787) | [Anvio](http://149.165.169.25:8080) | 149.165.169.25 |
 | Kraft, Jamie| [JupyterLab](http://149.165.173.135:8000) | [RStudio](http://149.165.173.135:8787) | [Anvio](http://149.165.173.135:8080) | 149.165.173.135 |
 | Kumar, Anil| [JupyterLab](http://149.165.175.200:8000) | [RStudio](http://149.165.175.200:8787) | [Anvio](http://149.165.175.200:8080) | 149.165.175.200 |
 | Leon Norena, Melissa| [JupyterLab](http://149.165.173.162:8000) | [RStudio](http://149.165.173.162:8787) | [Anvio](http://149.165.173.162:8080) | 149.165.173.162 |
@@ -79,7 +79,6 @@
 
 | Name | JupyterLab link | RStudio link | Anvio link (only when running) | IP |
 | ---- | --------------- | ------------ | ------------------------------ | -- |
-| Backup 1 | [JupyterLab](http://149.165.169.25:8000) | [RStudio](http://149.165.169.25:8787) | [Anvio](http://149.165.169.25:8080) | 149.165.169.25 |
 | Backup 2 | [JupyterLab](http://149.165.175.58:8000) | [RStudio](http://149.165.175.58:8787) | [Anvio](http://149.165.175.58:8080) | 149.165.175.58 |
 | Backup 3 | [JupyterLab](http://149.165.171.153:8000) | [RStudio](http://149.165.171.153:8787) | [Anvio](http://149.165.171.153:8080) | 149.165.171.153 |
 
@@ -91,3 +90,7 @@
 | ---- | --------------- | ------------ | ------------------------------ | -- |
 | Titus test | [JupyterLab](http://149.165.172.90:8000) | [RStudio](http://149.165.172.90:8787) | [Anvio](http://149.165.172.90:8080) | 149.165.172.90 |
 
+<!--
+frozen/kills instances
+Kennedy, Katherine 149.165.168.81
+-->
