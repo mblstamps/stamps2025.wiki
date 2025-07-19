@@ -81,6 +81,8 @@
 | ---- | --------------- | ------------ | ------------------------------ | -- |
 | Backup 2 | [JupyterLab](http://149.165.175.58:8000) | [RStudio](http://149.165.175.58:8787) | [Anvio](http://149.165.175.58:8080) | 149.165.175.58 |
 | Backup 3 | [JupyterLab](http://149.165.171.153:8000) | [RStudio](http://149.165.171.153:8787) | [Anvio](http://149.165.171.153:8080) | 149.165.171.153 |
+| Backup 4 | [JupyterLab](http://149.165.150.196:8000) | [RStudio](http://149.165.150.196:8787) | [Anvio](http://149.165.150.196:8080) | 149.165.150.196 |
+
 
 
 
@@ -91,6 +93,6 @@
 | Titus test | [JupyterLab](http://149.165.172.90:8000) | [RStudio](http://149.165.172.90:8787) | [Anvio](http://149.165.172.90:8080) | 149.165.172.90 |
 
 <!--
-frozen/kills instances
-Kennedy, Katherine 149.165.168.81
+frozen/killed instances
+Kennedy, Katherine 149.165.168.81, moved to 149.165.169.25
 -->
