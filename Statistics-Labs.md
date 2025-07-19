@@ -2,9 +2,9 @@ Each of these commands can be copied and pasted into your RStudio Server console
 
 ### Monday (?)
 
-`lm` lab: <br>
+regression lab: <br>
 ```
-download.file("https://raw.githubusercontent.com/statdivlab/stamps2025/refs/heads/main/stats-labs/lm-lab/lm-ggplot-lab.Rmd", "lm-ggplot-lab.Rmd")
+download.file("https://raw.githubusercontent.com/statdivlab/stamps2025/refs/heads/main/stats-labs/lm-lab/regression_lab.Rmd", "regression_lab.Rmd")
 ```
 
 `radEmu` lab: <br>
