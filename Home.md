@@ -140,6 +140,6 @@ Daily dining hall sessions in the Swope Cafeteria:
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon | |
+| 9am - noon |Statistics Foundation [Lecture](https://github.com/mblstamps/stamps2025/blob/main/day6/Presentations/1-foundations-2025.pdf) - Statistical Diversity Lab |
 | 2pm - 5pm | |
 | 7pm - 9pm | |
