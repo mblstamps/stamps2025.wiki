@@ -8,9 +8,8 @@ download.file("https://raw.githubusercontent.com/statdivlab/stamps2025/refs/head
 ```
 
 `radEmu` lab: <br>
-```
-download.file("https://raw.githubusercontent.com/statdivlab/stamps2025/refs/heads/main/stats-labs/differential-abundance/radEmu_lab.Rmd", "radEmu_lab.Rmd")
-```
+
+Download [differential-abundance.zip](https://github.com/mblstamps/stamps2025/blob/main/day6/differential-abundance.zip) file and upload to your RStudio server. Work through the file "radEmu_lab.Rmd". 
 
 `breakaway` and `DivNet` lab: <br>
 ```
