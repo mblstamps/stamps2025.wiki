@@ -151,5 +151,3 @@ Daily dining hall sessions in the Swope Cafeteria:
 | 9am - noon |[Metatranscriptomics](https://github.com/mblstamps/stamps2025/blob/main/day7/STAMPS_2025_MGX_MTX.pdf)  |
 | 2pm - 5pm | |
 | 7pm - 9pm | |
-
-https://github.com/mblstamps/stamps2025/blob/main/day7/STAMPS_2025_MGX_MTX.pdf
