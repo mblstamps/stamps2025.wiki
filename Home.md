@@ -148,6 +148,6 @@ Daily dining hall sessions in the Swope Cafeteria:
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9am - noon |Sarah Tucker - [Metatranscriptomics](https://github.com/mblstamps/stamps2025/blob/main/day7/STAMPS_2025_MGX_MTX.pdf)\ María Valdez Cabrera - [Slides](https://github.com/mblstamps/stamps2025/blob/main/day7/Phylogenomics/Slides.pdf), [Lab](https://hackmd.io/@mariaavc/S1RRb_ZUll)|
+| 9am - noon |Sarah Tucker - [Metatranscriptomics](https://github.com/mblstamps/stamps2025/blob/main/day7/STAMPS_2025_MGX_MTX.pdf).    María Valdez Cabrera - [Slides](https://github.com/mblstamps/stamps2025/blob/main/day7/Phylogenomics/Slides.pdf), [Lab](https://hackmd.io/@mariaavc/S1RRb_ZUll)|
 | 2pm - 5pm | |
 | 7pm - 9pm | |
