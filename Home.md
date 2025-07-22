@@ -143,3 +143,13 @@ Daily dining hall sessions in the Swope Cafeteria:
 | 9am - noon |Statistics Foundation [Lecture](https://github.com/mblstamps/stamps2025/blob/main/day6/Presentations/1-foundations-2025.pdf) - [Regression lab](https://github.com/mblstamps/stamps2025/wiki/Statistics-Labs) |
 | 2pm - 5pm | Inference and abundance [Lecture](https://github.com/mblstamps/stamps2025/blob/main/day6/Presentations/2-abundance-2025.pdf) - [Differential abundance lab](https://github.com/mblstamps/stamps2025/blob/main/day6/differential-abundance.zip)|
 | 7pm - 9pm | |
+
+#### <a name="19"></a> Tues, 22 July
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| 9am - noon |[Metatranscriptomics](https://github.com/mblstamps/stamps2025/blob/main/day7/STAMPS_2025_MGX_MTX.pdf)  |
+| 2pm - 5pm | |
+| 7pm - 9pm | |
+
+https://github.com/mblstamps/stamps2025/blob/main/day7/STAMPS_2025_MGX_MTX.pdf
