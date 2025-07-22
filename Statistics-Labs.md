@@ -17,7 +17,7 @@ Download [differential-abundance.zip](https://github.com/mblstamps/stamps2025/bl
 
 ### Tuesday
 
-`breakaway` and `DivNet` lab: <br>
+diversity lab: <br>
 ```
-download.file("https://raw.githubusercontent.com/statdivlab/stamps2025/refs/heads/main/stats-labs/diversity-lab/diversity-lab-key.Rmd", "diversity-lab.Rmd")
+download.file("https://raw.githubusercontent.com/statdivlab/stamps2025/refs/heads/main/stats-labs/diversity-lab/diversity-lab.Rmd", "diversity-lab.Rmd")
 ```
