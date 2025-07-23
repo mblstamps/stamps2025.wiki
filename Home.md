@@ -136,7 +136,7 @@ Daily dining hall sessions in the Swope Cafeteria:
 | 7pm - 9pm | Iva - anvi'o-related free work + discussion time |
 
 
-#### <a name="19"></a> Mon, 21 July
+#### <a name="21"></a> Mon, 21 July
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
@@ -144,10 +144,19 @@ Daily dining hall sessions in the Swope Cafeteria:
 | 2pm - 5pm | Inference and abundance [Lecture](https://github.com/mblstamps/stamps2025/blob/main/day6/Presentations/2-abundance-2025.pdf) - [Differential abundance lab](https://github.com/mblstamps/stamps2025/blob/main/day6/differential-abundance.zip)|
 | 7pm - 9pm | |
 
-#### <a name="19"></a> Tues, 22 July
+#### <a name="22"></a> Tues, 22 July
 
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9am - noon |Sarah Tucker - [Metatranscriptomics](https://github.com/mblstamps/stamps2025/blob/main/day7/STAMPS_2025_MGX_MTX.pdf).    María Valdez Cabrera - [Slides](https://github.com/mblstamps/stamps2025/blob/main/day7/Phylogenomics/Slides.pdf), [Lab](https://hackmd.io/@mariaavc/S1RRb_ZUll)|
 | 2pm - 5pm | [Feline Bile Slides](https://github.com/mblstamps/stamps2025/blob/main/day7/contamination/STAMPS25_low_bio_bile.pdf),   [Contamination_Slides](https://github.com/mblstamps/stamps2025/blob/main/day7/contamination/STAMPS25_contamination.pdf) - Ben <br/> [Decontam_lab](https://github.com/mblstamps/stamps2025/blob/main/day7/contamination/decontam_lab_bile.R) - Ben <br/> [Diversity slides](https://github.com/mblstamps/stamps2025/blob/main/day7/3-diversity-2025.pdf) - Amy|
 | 7pm - 9pm | |
+
+
+#### <a name="23"></a> Wed, 23 July
+
+| **Time**       | **Activity**        |
+|:-------------:|:-------------:|
+| 9am - noon | Integration activity! |
+| 2pm - 5pm | Hugo talk; [STAMPS closeout talk](https://github.com/mblstamps/stamps2025/blob/main/presentations/2025-stamps-end-of-course.pdf) |
+| 7pm - 9pm | Graduation @ Loeb Tent|
