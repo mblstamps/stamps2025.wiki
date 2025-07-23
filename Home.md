@@ -158,5 +158,5 @@ Daily dining hall sessions in the Swope Cafeteria:
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9am - noon | Integration activity! |
-| 2pm - 5pm | Hugo talk; [STAMPS closeout talk](https://github.com/mblstamps/stamps2025/blob/main/presentations/2025-stamps-end-of-course.pdf) |
+| 2pm - 5pm | Hugo talk [Slides](https://github.com/mblstamps/stamps2025/blob/main/day8/Day8_Afternoon_Session.pdf); [STAMPS closeout talk](https://github.com/mblstamps/stamps2025/blob/main/presentations/2025-stamps-end-of-course.pdf) |
 | 7pm - 9pm | Graduation @ Loeb Tent|
